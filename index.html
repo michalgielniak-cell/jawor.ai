@@ -28,7 +28,9 @@ button{font-family:inherit;cursor:pointer}
 header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:24px;height:64px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
-.brand img{height:34px;width:auto}
+.brand img{height:46px;width:auto;display:block}
+.brand-t{border-left:1px solid var(--line);padding-left:12px}
+@media(max-width:720px){.brand img{height:34px}.brand-t{display:none}}
 .brand b{font-weight:800;letter-spacing:.02em}
 .brand span{font-size:12px;color:var(--mute);display:block;font-weight:500}
 nav{display:flex;gap:4px;margin-left:auto}
@@ -146,13 +148,16 @@ footer{background:#101311;color:#c9cfca;padding:40px 0;font-size:13px}
 footer b{color:#fff}
 footer a{color:#9fd5b8}
 .fcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.kontakty{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px;font-size:13px}
+.kontakty li{line-height:1.45}
+.fnote{font-size:12px;color:#9aa39c;border-top:1px solid rgba(255,255,255,.12);padding-top:14px;margin-top:18px}
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#top"><img src="Logo JP 35-kopia_n.png" alt="Jawor-Parkiet" onerror="this.style.display='none'"><div><b>JAWOR.AI</b><span>Asystent salonów Jawor-Parkiet</span></div></a>
+    <a class="brand" href="#top"><img src="Logo%20JP%2035-kopia.png" alt="Jawor-Parkiet.pl – producent podłóg drewnianych"><div class="brand-t"><b>JAWOR.AI</b><span>Asystent salonów</span></div></a>
     <nav>
       <a href="#asystent">Asystent</a>
       <a href="#kolekcje">Kolekcje</a>
@@ -234,10 +239,26 @@ footer a{color:#9fd5b8}
 
 <footer>
   <div class="wrap fcols">
-    <div><b>Jawor-Parkiet Sp. z o.o.</b><br>ul. Grunwaldzka 87<br>13-300 Nowe Miasto Lubawskie</div>
-    <div><b>Dział handlowy</b><br><a href="mailto:dzial.handlu@jawor-parkiet.pl">dzial.handlu@jawor-parkiet.pl</a></div>
-    <div><b>Jawor.ai</b><br>Narzędzie wewnętrzne dla salonów firmowych i partnerskich. Odpowiedzi asystenta pochodzą z dokumentacji producenta; wiążące są karty, warunki gwarancji i cennik.</div>
+    <div><b>Jawor-Parkiet Sp. z o.o.</b><br>ul. Grunwaldzka 87<br>13-300 Nowe Miasto Lubawskie<br>tel./fax <a href="tel:+48564748085">+48 56 474 80 85</a><br><a href="https://jawor-parkiet.pl" target="_blank" rel="noopener">jawor-parkiet.pl</a></div>
+    <div><b>Dział handlu</b><br><a href="mailto:dzial.handlu@jawor-parkiet.pl">dzial.handlu@jawor-parkiet.pl</a>
+      <ul class="kontakty">
+        <li>Zamówienia – Anna Szymczyk<br><a href="tel:+48733003003">+48 733 003 003</a></li>
+        <li>Logistyka – Patrycja Tomaszewska<br><a href="tel:+48500211417">+48 500 211 417</a> · <a href="mailto:logistyka@jawor-parkiet.pl">logistyka@jawor-parkiet.pl</a></li>
+        <li>Kierownik Działu Handlu – Kamila Wietecha<br><a href="tel:+48667766760">+48 667 766 760</a> · <a href="mailto:k.wietecha@jawor-parkiet.pl">k.wietecha@jawor-parkiet.pl</a></li>
+      </ul>
+    </div>
+    <div><b>Przedstawiciele handlowo-techniczni</b>
+      <ul class="kontakty">
+        <li>Marcin Warda<br><a href="tel:+48502389121">+48 502 389 121</a> · <a href="mailto:m.warda@jawor-parkiet.pl">m.warda@jawor-parkiet.pl</a></li>
+        <li>Grzegorz Gruszczyk<br><a href="tel:+48882133957">+48 882 133 957</a> · <a href="mailto:g.gruszczyk@jawor-parkiet.pl">g.gruszczyk@jawor-parkiet.pl</a></li>
+        <li>Marcin Szatkowski<br><a href="tel:+48882133958">+48 882 133 958</a> · <a href="mailto:m.szatkowski@jawor-parkiet.pl">m.szatkowski@jawor-parkiet.pl</a></li>
+        <li>Sławomir Dolata – Menadżer ds. Inwestycji<br><a href="tel:+48882133959">+48 882 133 959</a> · <a href="mailto:s.dolata@jawor-parkiet.pl">s.dolata@jawor-parkiet.pl</a></li>
+        <li>Sebastian Sklepik – architekci (CAO)<br><a href="tel:+48882133956">+48 882 133 956</a> · <a href="mailto:s.sklepik@jawor-parkiet.pl">s.sklepik@jawor-parkiet.pl</a></li>
+        <li>Szymon Chossa – sieć franczyzowa<br><a href="tel:+48882133962">+48 882 133 962</a> · <a href="mailto:s.chossa@jawor-parkiet.pl">s.chossa@jawor-parkiet.pl</a></li>
+      </ul>
+    </div>
   </div>
+  <div class="wrap fnote">Jawor.ai – narzędzie wewnętrzne dla salonów firmowych i partnerskich. Odpowiedzi asystenta pochodzą z dokumentacji producenta; wiążące są karty informacyjne, warunki gwarancji i cennik. Ceny są sugerowanymi cenami detalicznymi netto.</div>
 </footer>
 
 <dialog id="dlg"><div class="dlg-h"><div class="eyebrow" id="dlgTag"></div><h2 id="dlgTitle" style="margin:.2em 0"></h2><p id="dlgLead" style="color:var(--mute);margin:0 0 6px"></p></div><div class="dlg-b" id="dlgBody"></div><div style="padding:0 26px 22px;display:flex;gap:10px;justify-content:flex-end"><button class="btn ghost" type="button" id="dlgAsk">Zapytaj asystenta</button><button class="btn" type="button" onclick="document.getElementById('dlg').close()">Zamknij</button></div></dialog>
